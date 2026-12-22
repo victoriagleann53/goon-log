@@ -46,3 +46,6 @@ New live journal, optional activity logging, outfit snapshots, recovery and sepa
 Currently Wearing uses a separate local storage key. Select actual inventory items; temporary journal descriptions stay local to the session. Existing saved outfit selections are not automatically treated as worn. Activity menus are grouped. Prior preview limitations remain.
 
 V3.3.2: Eight management destinations, optional visible-session scheduling, rule counters and shared activity history/statistics. Rules offer dismissible forfeits only. Browser testing outstanding.
+
+## V3.4 Toy Record
+Adds local equipment inventory, manual session records, noise filtering, charge and cleaning history, and JSON export. No automatic equipment-use instructions. Browser testing outstanding.
