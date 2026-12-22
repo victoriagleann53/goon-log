@@ -95,9 +95,9 @@ button{font-family:inherit;cursor:pointer;border:none;border-radius:10px;font-we
     <div class="sub">Form G-69 · one session at a time, no skipping</div>
   </div>
   <div class="body">
-    <button class="btn-go" onclick="location.hash='#log'">
+    <button class="btn-go" onclick="location.hash='#live'">
       <span class="t">Start a session</span>
-      <span class="d">Opens the log. Autosaves as you fill it in.</span>
+      <span class="d">Start or recover a live journal session.</span>
     </button>
     <button class="btn-go" onclick="location.hash='#stats'">
       <span class="t">Stats</span>
@@ -716,5 +716,5 @@ button{font-family:inherit;cursor:pointer;border:none;border-radius:10px;font-we
 })();
 </script>
 <script>if ('serviceWorker' in navigator && location.protocol.startsWith('http')) { window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(err => console.warn('Offline setup unavailable:', err))); }</script>
-<script src="./wardrobe.js"></script><script src="./activities.js"></script></body>
+<div class="page" id="page-live"><div class="top"><a href="#menu">Menu</a><h1>Live session</h1></div><div class="body" id="liveRoot"></div></div><script src="./wardrobe.js"></script><script src="./activities.js"></script><script src="./live.js"></script></body>
 </html>

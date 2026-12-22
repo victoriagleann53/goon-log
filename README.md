@@ -38,3 +38,6 @@ Selectable tags, color multipacks, duplicate warnings, and updated categories. E
 
 ## V3.2
 Category browser, search, filters, sorting, grid/list, grouped variants, favorites, bulk laundry and deletion, statistics and wardrobe navigation. Existing storage key retained.
+
+## V3.3 journal preview
+New live journal, optional activity logging, outfit snapshots, recovery and separate archive. Legacy records remain separate. Automatic task scheduling, consequence rules, templates and advanced statistics are not implemented in this preview.
