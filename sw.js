@@ -1,5 +1,5 @@
-const CACHE_NAME = 'goon-log-v3.4';
-const APP_SHELL = ['./', './index.html', './wardrobe.js', './activities.js', './live.js', './toys.js', './management.js', './wearing.js', './manifest.json', './icon.png', './icon-192.png', './icon-512.png'];
+const CACHE_NAME = 'goon-log-v3.5';
+const APP_SHELL = ['./', './index.html', './wardrobe.js', './activities.js', './live.js', './toys.js', './management.js', './templates.js', './wearing.js', './manifest.json', './icon.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
 });

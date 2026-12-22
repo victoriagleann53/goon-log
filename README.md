@@ -49,3 +49,6 @@ V3.3.2: Eight management destinations, optional visible-session scheduling, rule
 
 ## V3.4 Toy Record
 Adds local equipment inventory, manual session records, noise filtering, charge and cleaning history, and JSON export. No automatic equipment-use instructions. Browser testing outstanding.
+
+## V3.5 preview
+Unified template library, search/type filters, name/weight sorting, manual draws, testing and live draw integration. Existing saved entries migrate on first access. Supports clothing and numeric variables for neutral organization/journaling. No automatic equipment-use instructions. Legacy pages retained for compatibility. Browser testing outstanding.
