@@ -41,3 +41,6 @@ Category browser, search, filters, sorting, grid/list, grouped variants, favorit
 
 ## V3.3 journal preview
 New live journal, optional activity logging, outfit snapshots, recovery and separate archive. Legacy records remain separate. Automatic task scheduling, consequence rules, templates and advanced statistics are not implemented in this preview.
+
+## V3.3.1
+Currently Wearing uses a separate local storage key. Select actual inventory items; temporary journal descriptions stay local to the session. Existing saved outfit selections are not automatically treated as worn. Activity menus are grouped. Prior preview limitations remain.
