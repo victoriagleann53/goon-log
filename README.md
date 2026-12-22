@@ -44,3 +44,5 @@ New live journal, optional activity logging, outfit snapshots, recovery and sepa
 
 ## V3.3.1
 Currently Wearing uses a separate local storage key. Select actual inventory items; temporary journal descriptions stay local to the session. Existing saved outfit selections are not automatically treated as worn. Activity menus are grouped. Prior preview limitations remain.
+
+V3.3.2: Eight management destinations, optional visible-session scheduling, rule counters and shared activity history/statistics. Rules offer dismissible forfeits only. Browser testing outstanding.
